@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+logs/*.csv
+logs/*.log
+.vscode/
+.idea/
+EOFcat > .gitignore <<'EOF'
+.venv/
+__pycache__/
+*.pyc
+.env
+logs/*.csv
+logs/*.log
+.vscode/
+.idea/
+.lgd-nfy*
